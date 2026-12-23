@@ -39,3 +39,19 @@ Publicado pelo GitHub Pages na branch `main`, raiz do repositório.
 ## Créditos
 
 Desenvolvimento: **GS Digital**. Fotografias e conteúdo profissional: Thay Andrade. As fontes Playfair Display e DM Sans são distribuídas sob licenças OFL, incluídas em `assets/fonts/`.
+
+
+## Referências dos logotipos adicionais
+
+As marcas são exibidas apenas para identificar colaborações anteriores informadas por Thay Andrade, sem alegação de endosso atual. As imagens foram obtidas das seguintes referências visuais:
+
+- L’Oréal Paris: [página L’Oréal Paris](https://www.lorealparisusa.com/wedding-look-quiz)
+- Garnier: [Kimp](https://www.kimp.io/green-logos/)
+- Hidraderm: [catálogo Farmax, p. 25](https://www.dgmse.com.br/wp-content/uploads/2023/02/catalogo_farmax.pdf#page=25)
+- Niely Gold: [imagem de referência](https://down-br.img.susercontent.com/file/br-11134207-7r98o-md53cnx7ibr5cf)
+- Mantecorp Skincare: [loja oficial](https://www.mercadolivre.com.br/loja/mantecorp)
+- Yes! Cosmetics: [Coisas da Vida](https://www.coisasdavida.net.br/2021/03/yes-cosmetics-lanca-novo-modelo-de-loja.html)
+- Fluency Academy: [plataforma Spencer](https://spencer.fluencyacademy.io/login)
+- Magalu: [referência visual](https://www.estagiotrainee.com/post/programa-trainee-inteligencia-artificial-magalu)
+
+Os logotipos pertencem a seus respectivos titulares.
