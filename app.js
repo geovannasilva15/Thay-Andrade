@@ -1,0 +1,18 @@
+const works=[
+ {title:'Melissa',category:'marcas produtos',type:'Colaboração',image:'21',alt:'Montagem de registros de colaboração com Melissa'},
+ {title:'Usaflex',category:'marcas produtos',type:'Colaboração',image:'22',alt:'Thay em uma loja Usaflex'},
+ {title:'Azul Calçados',category:'marcas produtos',type:'Colaboração',image:'20',alt:'Thay demonstrando calçados na loja Azul'},
+ {title:'Looks e acessórios',category:'moda produtos',type:'Moda & lifestyle',image:'35',alt:'Montagem de looks e acessórios'},
+ {title:'Editorial de moda',category:'moda',type:'Moda & lifestyle',image:'32',alt:'Ensaio com roupas e acessórios em ambiente externo'},
+ {title:'Estilo no cotidiano',category:'moda',type:'Moda & lifestyle',image:'34',alt:'Registros de diferentes looks'},
+ {title:'Moda e experiências',category:'moda',type:'Lifestyle',image:'33',alt:'Registros de looks em ambientes variados'},
+ {title:'Calçados e eventos',category:'moda produtos',type:'Produtos',image:'36',alt:'Montagem de calçados e registros de eventos'}
+];
+const gallery=document.querySelector('#gallery'),dialog=document.querySelector('#lightbox');
+let active='all',visible=works,current=0,trigger;
+function render(){visible=active==='all'?works:works.filter(w=>w.category.split(' ').includes(active));gallery.replaceChildren();visible.forEach((w,i)=>{const b=document.createElement('button');b.className='work';b.type='button';b.setAttribute('aria-label','Ampliar '+w.title);b.innerHTML='<div class="work-photo"><img loading="lazy" src="assets/photo-'+w.image+'.jpeg" alt="'+w.alt+'"></div><div class="work-desc"><h3>'+w.title+'</h3><span>'+w.type+'</span></div>';b.addEventListener('click',()=>{trigger=b;current=i;updateDialog();dialog.showModal()});gallery.append(b)})}
+function updateDialog(){const w=visible[current];document.querySelector('#photo-title').textContent=w.title;const img=document.querySelector('#photo-full');img.src='assets/photo-'+w.image+'.jpeg';img.alt=w.alt;document.querySelector('#photo-count').textContent=(current+1)+' de '+visible.length}
+document.querySelectorAll('.filter').forEach(b=>b.addEventListener('click',()=>{active=b.dataset.filter;document.querySelectorAll('.filter').forEach(x=>{x.classList.toggle('active',x===b);x.setAttribute('aria-pressed',String(x===b))});render()}));
+document.querySelector('#close').addEventListener('click',()=>dialog.close());document.querySelector('#prev').addEventListener('click',()=>{current=(current+visible.length-1)%visible.length;updateDialog()});document.querySelector('#next').addEventListener('click',()=>{current=(current+1)%visible.length;updateDialog()});dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close()});dialog.addEventListener('close',()=>trigger?.focus());dialog.addEventListener('keydown',e=>{if(e.key==='ArrowRight')document.querySelector('#next').click();if(e.key==='ArrowLeft')document.querySelector('#prev').click()});
+const menu=document.querySelector('.menu'),nav=document.querySelector('#navlinks');menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open))});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false')}));
+document.querySelector('#proposal').addEventListener('submit',e=>{e.preventDefault();const f=new FormData(e.currentTarget);const text='Olá, Thay! Tudo bem? Meu nome/marca é '+f.get('name')+'. Tenho interesse em uma parceria de '+f.get('type')+'.\n\nSobre o projeto: '+f.get('message')+'\n\nPodemos conversar?';window.open('https://wa.me/5511982393740?text='+encodeURIComponent(text),'_blank','noopener,noreferrer')});render();
