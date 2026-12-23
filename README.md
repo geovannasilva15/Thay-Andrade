@@ -10,7 +10,7 @@ Portfólio de Thay Andrade, criadora de conteúdo e UGC, desenvolvido pela **GS 
 - Galeria de trabalhos com filtros e ampliação navegável por teclado.
 - Carrossel de marcas com logotipos do mídia kit, pausa e preferência de movimento reduzido.
 - WhatsApp flutuante e formulário de proposta com mensagem personalizada.
-- Solicitação de mídia kit pelo WhatsApp.
+- [Download do mídia kit profissional (PDF, sem preços)](assets/Midia-Kit-Thay-Andrade.pdf).
 - Metadados de compartilhamento, dados estruturados e favicon próprio.
 - Fotografias otimizadas em WebP e fontes locais.
 
@@ -29,8 +29,8 @@ Abra http://localhost:8000.
 ## Estrutura
 
 - `index.html`: estrutura e conteúdo.
-- `style.css`: identidade visual, responsividade e animações.
-- `app.js`: menu, galeria, carrossel, formulários e efeitos de entrada.
+- `style-v3.css`: identidade visual, responsividade e animações.
+- `app-v3.js`: menu, galeria, carrossel, formulários e efeitos de entrada.
 - `assets/`: fotografias, logotipos, fontes e favicon.
 - `sitemap.xml`: mapa do site.
 
