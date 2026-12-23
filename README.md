@@ -1,45 +1,41 @@
 # Thay Andrade — Portfólio profissional
 
-Site institucional e portfólio de Thay Andrade, criadora de conteúdo e UGC, desenvolvido pela **GS Digital**.
+Portfólio de Thay Andrade, criadora de conteúdo e UGC, desenvolvido pela **GS Digital**.
 
-## Sobre o projeto
+**[Acessar o site](https://geovannasilva15.github.io/Thay-Andrade/)**
 
-Portfólio responsivo com apresentação profissional, nichos de atuação, colaborações, galeria de trabalhos com filtros e visualização ampliada, serviços e formulário que prepara uma mensagem de proposta para o WhatsApp.
+## Funcionalidades
 
-## Tecnologias
+- Layout responsivo com identidade visual editorial em bege e terracota.
+- Galeria de trabalhos com filtros e ampliação navegável por teclado.
+- Carrossel de marcas com logotipos do mídia kit, pausa e preferência de movimento reduzido.
+- WhatsApp flutuante e formulário de proposta com mensagem personalizada.
+- Solicitação de mídia kit pelo WhatsApp.
+- Metadados de compartilhamento, dados estruturados e favicon próprio.
+- Fotografias otimizadas em WebP e fontes locais.
 
-- HTML5
-- CSS3
-- JavaScript (sem dependências externas)
+## Desenvolvimento
 
-## Executar localmente
-
-Clone o repositório e abra `index.html` no navegador. Não é necessário instalar dependências.
+HTML, CSS e JavaScript, sem dependências externas. Para executar:
 
 ```bash
 git clone https://github.com/geovannasilva15/Thay-Andrade.git
 cd Thay-Andrade
-```
-
-Para servir os arquivos localmente, opcionalmente execute:
-
-```bash
 python -m http.server 8000
 ```
 
-Acesse `http://localhost:8000`.
+Abra http://localhost:8000.
 
 ## Estrutura
 
-- `index.html` — conteúdo e estrutura do site
-- `style.css` — identidade visual e layout responsivo
-- `app.js` — navegação, galeria, filtros e formulário
-- `assets/` — fotografias fornecidas no mídia kit
+- `index.html`: estrutura e conteúdo.
+- `style.css`: identidade visual, responsividade e animações.
+- `app.js`: menu, galeria, carrossel, formulários e efeitos de entrada.
+- `assets/`: fotografias, logotipos, fontes e favicon.
+- `sitemap.xml`: mapa do site.
 
-## Publicação
-
-Projeto estático compatível com o GitHub Pages. Configure a publicação pela branch `main`, na raiz do repositório, em **Settings > Pages**.
+Publicado pelo GitHub Pages na branch `main`, raiz do repositório.
 
 ## Créditos
 
-Desenvolvimento: GS Digital. Fotografias e conteúdos profissionais: Thay Andrade.
+Desenvolvimento: **GS Digital**. Fotografias e conteúdo profissional: Thay Andrade. As fontes Playfair Display e DM Sans são distribuídas sob licenças OFL, incluídas em `assets/fonts/`.

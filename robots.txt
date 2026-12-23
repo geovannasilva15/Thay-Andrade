@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://geovannasilva15.github.io/Thay-Andrade/sitemap.xml
